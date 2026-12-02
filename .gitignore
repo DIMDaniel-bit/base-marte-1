@@ -1,4 +1,6 @@
+# Este es el documento .gitignore
 logs
 build
 *.log
 .env
+*.tmp
